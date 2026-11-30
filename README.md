@@ -24,6 +24,7 @@ If you want the absolute *best* performance and have the money, I personally wou
 * [The Server's Performance Rate ConVar Values](#the-servers-performance-rate-convar-values)
 * [Monitoring Server Performance](#monitoring-server-performance)
 * [Dedicated Hosting VS LAN Server](#dedicated-hosting-vs-lan-server)
+* [Checking Servers With The GameSpice App (Experimental)](#checking-servers-with-the-gamespice-app-experimental)
 * [See Also](#see-also)
 * [Conclusion](#conclusion)
 
@@ -127,6 +128,20 @@ While the subscription-based fee that often comes with dedicated hosting is ofte
 Additionally, here are a couple reasons not to host your server at home.
 * Some ISPs are against hosting a public game server on your home network.
 * Higher home electric and network bandwidth costs depending on how many servers are ran, the server's load, the server's processor, etc.
+
+## Checking Servers With The GameSpice App (Experimental)
+[**GameSpice**](https://gamespice.net) is our **open source** gaming platform for games, mods, servers, and addons, and the [GameSpice App](https://gamespice.net/app) is its desktop home (Windows, Linux, and macOS). **The app is experimental and only partially tested**, so use it **alongside** your usual tools, not instead of it. The source is on [GitHub](https://github.com/gamespice-platform/app) (GPL-3.0), and bugs go in its [issues](https://github.com/gamespice-platform/app/issues).
+
+**Install:** on Linux run `curl -fsSL https://gamespice.net/install.sh | sh` (no root needed). On Windows or macOS, download the installer from the [releases page](https://github.com/gamespice-platform/app/releases) (`setup.exe`/`setup.msi` or the portable build on Windows, `.dmg` on macOS).
+
+For Source engine servers, the app's server browser (the **Servers** area) is useful once your server is running:
+
+* It queries game servers **from your own device**, so the player count is current and the latency is the one **you** would actually get, not a figure measured from somewhere else.
+* The latency refresh interval is configurable (one second by default).
+* It has a built-in **RCON** client for Source servers. RCON passwords are encrypted on your device and never sent to the website.
+* Use it to compare latency against what you expect from your hosting, then use the `net_graph` areas and ConVars in this guide to dig into why.
+
+The app does not host or start a server for you and does not replace the monitoring described in this guide. It is a quick way to see how a server feels from a player's side. The Source engine games it lists are only partly tested.
 
 ## See Also
 * [NFOservers](https://nfoservers.com) - [Valve games lag troubleshooting guide](https://forums.nfoservers.com/viewtopic.php?f=25&t=3930) 
